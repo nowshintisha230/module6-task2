@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module7 Task2</title>
+    <style>
+        .div-3{
+            background-color: blueviolet;
+            height:150px;
+            width:150px; 
+            font-size:30px;
+            padding:10px;
+            border-radius: 5px;
+            color:white;
+           font-family: Arial, Helvetica, sans-serif;
+             border:3px solid lightslategray;
+        }
+        .div-4{
+            background-color: cadetblue;
+             height:150px;
+            width:150px; 
+             font-size:30px;
+            padding:10px;
+             border-radius: 5px;
+             color:white;
+             font-family: Arial, Helvetica, sans-serif;
+               border:3px solid lightslategray;
+        }
+        .div-34{
+           display: flex;
+            gap:5px;
+            
+        }
+           .div-2{
+            background-color: orange;
+            height:150px;
+            width:325px; 
+             font-size:30px;
+            padding:10px;
+             border-radius: 5px;
+             color:white;
+             font-family: Arial, Helvetica, sans-serif;
+               border:3px solid lightslategray;
+        }
+        .div-234{
+            display: flex;
+            flex-direction: column;
+            gap:5px;
+        }
+        .div-1{
+             background-color: mediumvioletred;
+             height:325px; 
+            width:325px; 
+             font-size:30px;
+            padding:10px;
+            border:3px solid lightslategray;
+             border-radius: 5px;
+             color:white;
+             font-family: Arial, Helvetica, sans-serif;
+        }
+        .container{
+            display: flex;
+            gap:5px;
+        }
+        @media screen and (max-width:776px) {
+            .container{
+                display: grid;
+                grid-template-columns: repeat(1,1fr);
+            }
+               .div-34{
+                 display: grid;
+                grid-template-columns: repeat(1,1fr);
+               }
+                .div-3 , .div-4 { 
+                     height:170px;
+            width:100%; 
+                }
+                .div-2 , .div-1{
+                    height:170px;
+            width:100%;  
+                }
+               
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+<div class="div-1">1</div>
+
+<div class="div-234">
+<div class="div-2">2</div>
+
+<div class="div-34">
+<div class="div-3">3</div>
+<div class="div-4">4</div>
+</div>
+</div>
+
+    </div>
+</body>
+</html>
